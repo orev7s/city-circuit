@@ -111,7 +111,11 @@ export const words={
   "limited": "16-round match",
   "noData": "No moves yet.",
   "next": "Next rent",
-  "turn": "Turn"
+  "turn": "Turn",
+  "rolling": "Rolling dice",
+  "moving": "On the move",
+  "inTransit": "{0} is traveling",
+  "reload": "Reload to update"
  },
  "tr": {
   "brand": "Şehir Turu",
@@ -225,7 +229,11 @@ export const words={
   "limited": "16 ellik oyun",
   "noData": "Henüz hamle yok.",
   "next": "Yeni kira",
-  "turn": "Sıra"
+  "turn": "Sıra",
+  "rolling": "Zarlar atılıyor",
+  "moving": "Yolda",
+  "inTransit": "{0} ilerliyor",
+  "reload": "Güncellemek için yenile"
  },
  "ar": {
   "brand": "جولة المدن",
@@ -339,7 +347,11 @@ export const words={
   "limited": "١٦ جولة",
   "noData": "لا تحركات بعد.",
   "next": "الإيجار الجديد",
-  "turn": "الدور"
+  "turn": "الدور",
+  "rolling": "جارٍ رمي النرد",
+  "moving": "في الطريق",
+  "inTransit": "{0} يتحرك على اللوحة",
+  "reload": "أعد التحميل للتحديث"
  }
 };
 export const names={"en":["Departure","Damascus","Lyon","İzmir","Harbor","Aleppo","Marseille","İstanbul","City fair","Granada","Tunis","Lisbon","Station","Kyoto","Cairo","Paris"],"tr":["Kalkış","Şam","Lyon","İzmir","Liman","Halep","Marsilya","İstanbul","Şenlik","Granada","Tunus","Lizbon","İstasyon","Kyoto","Kahire","Paris"],"ar":["الانطلاق","دمشق","ليون","إزمير","المرفأ","حلب","مرسيليا","إسطنبول","المهرجان","غرناطة","تونس","لشبونة","المحطة","كيوتو","القاهرة","باريس"]};
